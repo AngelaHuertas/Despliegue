@@ -16,7 +16,7 @@ FROM eclipse-temurin:17-jre-alpine
 WORKDIR /app
 
 # Copiar el JAR generado en el stage anterior
-COPY --from=build /app/target/adso-0.0.1-SNAPSHOT .jar adso.jar
+COPY --from=build /app/target/adso-0.0.1-SNAPSHOT.jar adso.jar
 
 EXPOSE 8080
 
